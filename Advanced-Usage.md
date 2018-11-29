@@ -1,6 +1,3 @@
-# Advanced Usage
-Other uses
-
 ## Send Request Directly
 
 ```csharp
